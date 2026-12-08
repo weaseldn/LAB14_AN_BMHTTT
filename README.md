@@ -1,1 +1,5 @@
 # LAB14_AN_BMHTTT
+Nguyễn Trần Hữu Đức 
+11_CNPM1
+MSSV 1150080049
+lAB5_HamBam
